@@ -1,0 +1,5 @@
+{
+  "name": "DebtLens AI",
+  "description": "An intelligent technical debt analyzer that scans your codebase for hotspots, complexity, and maintainability issues using AI-powered static analysis.",
+  "requestFramePermissions": []
+}
